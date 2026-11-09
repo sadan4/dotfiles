@@ -11,6 +11,8 @@
 				})
 			unstable.ungoogled-chromium
 			# unstable.microsoft-edge
+			kdePackages.ark
+			kdePackages.dolphin
 		];
 	};
 }
