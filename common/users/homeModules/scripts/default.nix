@@ -55,6 +55,7 @@ in {
 			paste
 			# for use in places where `paste` is shadowed by coreutils paste
 			paste2
+			pkgs.xsel
 			copy
 			# env for clipboard command will be required by their respective environemnts
 			(mkScript {
