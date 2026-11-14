@@ -13,6 +13,7 @@
 		./hardware-configuration.nix
 		../../common/systemModules/boot.nix
 		../../common/systemModules/kernel.nix
+		../../common/systemModules/mac-kvm.nix
 		../../common/systemModules/audio.nix
 		../../common/systemModules/hyprland.nix
 		../../common/systemModules/tailscale.nix
