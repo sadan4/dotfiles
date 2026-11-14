@@ -4,6 +4,7 @@ keys:
   - &win10 age1cz006hex596lmj88kkhrkvq89luqk59hxuq83q4kvhz82ltwpe4ss8gm3t
   - &serverpc age1sn4uu6r6wrylpznx75jcw7ww58r9cut35n40gu4scpt9xy79rgrq2d7wga
   - &desktopWsl age13mlkm4t2gasf3409syn5xuarja63rukx937e4p3msyzg8x9ayp4se9nz2r
+  - &desktopDarwin age1xl3d9p7rlym3ylzt3w26ekhjlha89rq76q69lqmv7xrgfeajhqjqs63ejj
 creation_rules:
   - path_regex: .ini
     key_groups:
@@ -55,6 +56,7 @@ creation_rules:
         - *win10
         - *serverpc
         - *desktopWsl
+        - *desktopDarwin
   - path_regex: ziplineSecret.txt$
     key_groups:
       - age:
@@ -71,3 +73,4 @@ creation_rules:
         - *win10
         - *serverpc
         - *desktopWsl
+        - *desktopDarwin
