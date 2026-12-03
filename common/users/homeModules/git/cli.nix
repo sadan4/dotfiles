@@ -31,7 +31,7 @@
 					format = "ssh";
 				};
 				user = {
-					signingkey = "~/.ssh/id_ed25519";
+					signingkey = "~/.ssh/id_mldsa44_ed25519";
 				};
 				commit = {
 					# yes, commit is `gpgsign` and tag is `gpgSign`
