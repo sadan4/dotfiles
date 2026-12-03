@@ -1,5 +1,6 @@
 keys:
   - &desktop age1xsuyaeehzv4ar4f6xpc6tfp9pttzjf7qdyl3x2tj42vjc8szlqpq834e3d
+  - &desktop-pq age1pq13fpec2rngslg8z7j5fee9a6lyp5vr6jz0cw3vew2hszmlw4t5mz6k33e5hwvxzveaf26txygdmkztrfvv37znje0qe2hykyufz94hj7seefzg3x2y7pxnc3nmnuu7dv4wkl7kkntupymewzdl9n4mvwyn7d9rnvd2yw07x3tdjvgcfceztasw0mjtgaast96vk9znur4r2vsrjcgkssqyd555hf6rvg83mskjgl32ua7tquuftmsrvnukfx0qyh0xw77djysunpzwvgcxeg89qeegkzl98qpgg4rpw8g9xzwjfwte3ej46yxa66qm90c9ns7f8rpqv5g2sfxccrt8h7xc3mv2x3jcc7wxn94spaxvrt22hr2wau7dplzz6r2j0e8rwrmha0mqdq35rqa9wnejnug7ajpk7fc5f6e7zk9l59py6yztnyzxzk5yh5h5u0lhnyey4r2mkujkxtd8npxykv3q3z4enn54hs58vftqzmsua78y7exc9mmpntns9kvr03hspfnumyrmv4rmuf2qmenclupqvz5vlzsv7k80nk3tnkgqflzv7nnx2zxq92emjgx3nemktsl5k7a3pe34dwzz48rr8fvgtyzxprwjkjpdrd62268grpw5rrcvx4xrevmrxm676vg9099gh2lqg9uny68zsdjc7vcqe0p0y8dqwpkdjdy0avfn85ksts72kdh277dvmqjkcqxagtueafew5xzggcux3j68yfkhhwqxsu4cufdjalrj0pnkw4c2k6sgp2a0ds3vnpps5ghlcg3tngysz0vx9h554vhgyjka5gu57sh0qvjxglztyw4aegvqse8lde3q7e3wnmurzvmplreht33pykjy9qhckz4zs29mdmq2mzt6ewtdcqtjmejryl9rxj79c5nzpjyxhmjnzau2apxlk9ems3pr2mpfs6rd08803qhty3qpcz3m06z87x0w8242dccczkpkaygwfez9gfekj2mewdc9q5ns9qkdn9j0q5nxj68yvzm2srttg4npe4y085fzrqtqg7y7ytgx0as9hlxv6nkq7qq2spaujf7v5djmpjpzv2sy7wec4nt4v5n6wn9vqnmfre7t8cyezzqkr9e74uqpd0ysj5dh0fv642ucakyn7mx48wr59przk3pnq7q7v3gje2hqxxxvc7tp9lcvaqpzxvpg0jfqsgnztjtcq73vuqdpuzyxyv2hwknw5au0sm5625lpkg6sgyfs209ftwjyp66w5stzjk09y5243j9nre30j7fz52efw4j4wemqug4z9xzt3sd0wrg6fkwvj5m0m03ynjuw3rxg3rn7kal8e3zetexdf78gpxgxn8cpc3upjapdp98f7nuy5zw5pc96g64uwdquedgdxwc9d5vga33xe23tdtsj22u9tn5q55e7fx6fqu8w338kxye82cte3lruw8gpfpvmmzypcy3shqjtwqfvv70ae4vqm3e668gg7ffc8w5jexrzgfu5ldycnptzx3qxd8xdwk0vg4qcnagp8skqrh4j7rvqcsp66qt5fztvur5nzjuyvxuzx4urf3dfmqvzakq322xjfgmfpwkcucpuasz9juq3g6x0wp86j72vgkgxfze90xecad3xcrrudc8p340syg2g7szylx28g4tj9a3p7t75tp6cj3u98pn5jvumx57k0zhp7tnwesqwk2zqfdt62aqxgsdsty8mchehk40sa6nfwkhy3zexqs8476jvf8cykyr78ph29zv62s800cgpew4fnm9d8p7g4e0strqwpjv0ar9guff26jrwazalc4erpgmwan6kvzjcw7w5jeufm4x8r5q6cw7atdvslm8gc96reuys5uqwcm53r03ndck6sy00wlhtp5nrjnapwwfyc063sgu28ytffsuvheel7clpsac40zzw5pjfk32
   - &laptop age1syaxvec0zg07sxpllvenzflh9clf82u05hz40pq6mh42zczlwdrqa7jdvl
   - &win10 age1cz006hex596lmj88kkhrkvq89luqk59hxuq83q4kvhz82ltwpe4ss8gm3t
   - &serverpc age1sn4uu6r6wrylpznx75jcw7ww58r9cut35n40gu4scpt9xy79rgrq2d7wga
@@ -9,49 +10,49 @@ creation_rules:
   - path_regex: .ini
     key_groups:
     - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
   - path_regex: .pem$
     key_groups:
     - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
   - path_regex: .json$
     key_groups:
     - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
   - path_regex: .conf
     key_groups:
     - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
   - path_regex: .sh$
     key_groups:
     - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
   - path_regex: .env$
     key_groups:
     - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
   - path_regex: secrets/hosts
     key_groups:
       - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
@@ -60,7 +61,7 @@ creation_rules:
   - path_regex: ziplineSecret.txt$
     key_groups:
       - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
@@ -68,7 +69,7 @@ creation_rules:
   - path_regex: secrets.yaml$
     key_groups:
       - age:
-        - *desktop
+        - *desktop-pq
         - *laptop
         - *win10
         - *serverpc
