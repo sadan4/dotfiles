@@ -1,3 +1,11 @@
+(defcfg
+    process-unmapped-keys no
+    linux-dev-names-include (
+        "HP, Inc HyperX Alloy Origins Core"
+        "HP, Inc HyperX Alloy Origins Core Keypad"
+        "HP, Inc HyperX Alloy Origins Core Consumer Control"
+    )
+)
 (defsrc
     caps
 )

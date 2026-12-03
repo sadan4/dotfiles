@@ -46,7 +46,11 @@
 				--cfg ${./config.kbd}
 			'';
 			User = "root";
+			Restart = "always";
+			RestartSec = 1;
 		};
+		# we don't want to be waiting after a restart
+		unitConfig.StartLimitIntervalSec = 0;
 		wantedBy = ["multi-user.target"];
 	};
 }

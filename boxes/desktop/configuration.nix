@@ -14,8 +14,10 @@
 		../../common/systemModules/boot.nix
 		../../common/systemModules/kernel.nix
 		../../common/systemModules/mac-kvm.nix
+		(import ../../common/systemModules/mac-kvm-session.nix {NAME = "meyer";})
 		../../common/systemModules/audio.nix
 		../../common/systemModules/hyprland.nix
+		../../common/systemModules/ly.nix
 		../../common/systemModules/tailscale.nix
 		../../common/systemModules/gaming.nix
 		../../common/systemModules/crypt.nix
