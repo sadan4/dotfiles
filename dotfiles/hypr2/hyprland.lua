@@ -1,3 +1,4 @@
+hl.plugin.load(os.getenv("HOME") .. "/.local/lib/hyprland/libeis-xtest.so")
 hl.on("hyprland.start", function()
 	hl.exec_cmd("dbus-update-activation-environment --systemd --all && systemctl --user stop graphical-session.target && systemctl --user start hyprland-session.target")
 end)

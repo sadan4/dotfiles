@@ -3,7 +3,9 @@
 	config,
 	inputs,
 	...
-}: {
+}: let
+	slop = pkgs.callPackage ../../systemModules/hyprland-eis-xtest/package.nix {};
+in {
 	imports = [inputs.caelestia-shell.homeManagerModules.default];
 	programs.caelestia = {
 		enable = true;
@@ -20,6 +22,10 @@
 				recursive = true;
 				source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos/dotfiles/hypr2";
 				target = "./.config/hypr";
+			};
+			slop-plugin = {
+				source = "${slop}/lib/libeis-xtest.so";
+				target = ".local/lib/hyprland/libeis-xtest.so";
 			};
 		};
 	};
