@@ -10,6 +10,7 @@
 			jadx
 			cpkg.jitwatch
 			gradle
+			gradle-completion
 			kotlin
 			bazel_8
 		];
