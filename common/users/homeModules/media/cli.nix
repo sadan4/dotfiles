@@ -4,6 +4,7 @@
 			imagemagick
 			ffmpeg
 			yt-dlp
+			mkvtoolnix
 		];
 	};
 }
