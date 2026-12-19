@@ -54,6 +54,7 @@ in {
 			asciinema-agg
 			fd
 			eza
+			sl
 		];
 		sessionVariables = {
 			POWERSHELL_PATH = "${pkgs.powershell}/bin/pwsh";
