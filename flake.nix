@@ -64,6 +64,10 @@
 			url = "github:sadan4/cppman";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+		transcode = {
+			url = "github:sadan4/transcode";
+			inputs.nixpkgs.follows = "nixpkgs-unstable";
+		};
 	};
 	outputs = {
 		self,

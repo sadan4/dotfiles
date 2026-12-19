@@ -1,4 +1,8 @@
-{pkgs, ...}: {
+{
+	pkgs,
+	inputs,
+	...
+}: {
 	imports = [
 		../stable.nix
 	];
@@ -13,6 +17,7 @@
 			peek
 			screenkey
 			jellyfin-desktop
+			inputs.transcode.packages.${pkgs.stdenv.hostPlatform.system}.default
 		];
 	};
 }
