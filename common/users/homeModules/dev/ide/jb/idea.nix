@@ -12,7 +12,7 @@
 				#   inherit (ij) version meta;
 				#   targetPkgs = _: [
 				#     ij
-				#     libz
+				#     zlib
 				#     libGL
 				#     freetype
 				#     fontconfig

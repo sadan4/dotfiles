@@ -11,6 +11,14 @@
 			};
 		};
 	};
+	xfconf = {
+		settings = {
+			xfce4-keyboard-shortcuts = {
+				"commands/custom/<Alt>p" = "rofi -show drun";
+				"commands/custom/<Alt>p/startup-notify" = false;
+			};
+		};
+	};
 	programs = {
 #   	plasma = {
 #   		hotkeys = {

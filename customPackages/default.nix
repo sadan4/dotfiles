@@ -18,6 +18,7 @@ in {
 						ceserver = inputs.ceserver.flakePackage pkgs;
 						dvm = pkgs.callPackage ./dvm {};
 						jitwatch = pkgs.callPackage ./jitwatch {};
+						slop-desktop = pkgs.callPackage ./slop-desktop {};
 					};
 				})
 		];

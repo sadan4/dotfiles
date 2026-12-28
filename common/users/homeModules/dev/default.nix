@@ -1,13 +1,14 @@
 {pkgs, ...}: {
 	imports = [
 		../unstable.nix
+		../../../../customPackages
 	];
 	home = {
 		packages = with pkgs; [
 			gnumake
 			(binutils-unwrapped.override {
-					withAllTargets = true;
-				})
+				withAllTargets = true;
+			})
 			# cloc but faster
 			tokei
 			libtree
@@ -16,6 +17,7 @@
 			d-spy
 			hyperfine
 			unstable.claude-code
+			cpkg.slop-desktop
 			unstable.opencode
 			unstable.opencode-desktop
 		];

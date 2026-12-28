@@ -6,7 +6,7 @@
 	imports = [
 		inputs.plasma-manager.homeModules.plasma-manager
 		# TODO: import dynamically based on hostname
-		./displays/nix-desktop-evo4b5.nix
+		./displays/nix-desktop-evo4b5.plasma.nix
 	];
 	programs = {
 		plasma = {

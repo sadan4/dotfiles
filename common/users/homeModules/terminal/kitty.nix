@@ -16,6 +16,14 @@
 			"nk" = "kitty --detach";
 		};
 	};
+	xfconf = {
+		settings = {
+			xfce4-keyboard-shortcuts = {
+				"commands/custom/<Shift><Alt>Return" = "kitty";
+				"commands/custom/<Shift><Alt>Return/startup-notify" = false;
+			};
+		};
+	};
 	programs = {
 		zsh = {
 			# Completion support for kitten

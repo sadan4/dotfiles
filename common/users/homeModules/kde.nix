@@ -20,6 +20,14 @@
 			bitwarden-desktop
 		];
 	};
+	xfconf = {
+		settings = {
+			xfce4-keyboard-shortcuts = {
+				"commands/custom/<Primary><Shift>k" = "xkill";
+				"commands/custom/<Primary><Shift>k/startup-notify" = false;
+			};
+		};
+	};
 	programs = {
 		plasma = {
 			hotkeys = {

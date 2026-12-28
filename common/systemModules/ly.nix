@@ -3,8 +3,8 @@
 		displayManager = {
 			ly = {
 				enable = true;
-				# we don't have any x11 desktops rn
-				x11Support = false;
+				# needed for xfce
+				x11Support = true;
 			};
 		};
 	};

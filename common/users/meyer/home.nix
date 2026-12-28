@@ -15,11 +15,12 @@
 		../homeModules/dev/python.nix
 		../homeModules/dev/vim.nix
 		../homeModules/dev/rust.nix
+		../homeModules/displays/nix-desktop-evo4b5.nix
 		../homeModules/media
 		../homeModules/scripts
 		../homeModules/audio.nix
 		../homeModules/etcher.nix
-		# ../homeModules/flameshot.nix
+		../homeModules/flameshot.nix
 		# ../homeModules/frog.nix
 		../homeModules/gaming.nix
 		../homeModules/git
@@ -33,6 +34,7 @@
 		../homeModules/terminal
 		../homeModules/virt.nix
 		../homeModules/web.nix
+		../homeModules/xfce.nix
 		../homeModules/zsh.nix
 	];
 	# Home Manager needs a bit of information about you and the paths it should
