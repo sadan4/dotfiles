@@ -1,4 +1,16 @@
 {pkgs, ...}: {
+	nixpkgs = {
+		overlays = [
+			(_: prev: {
+					btop =
+						prev.btop.overrideAttrs (old: {
+								# Show program names instead of full nix store paths
+								# https://github.com/NotAShelf/nyxexprs/blob/main/pkgs/btop/patches/normalize_processes.patch
+								patches = (old.patches or []) ++ [./patches/btop-normalize-processes.patch];
+							});
+				})
+		];
+	};
 	home = {
 		packages = with pkgs; [
 			# CLI ONLY
