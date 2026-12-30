@@ -2,9 +2,10 @@
 	pkgs,
 	config,
 	inputs,
+	unstable,
 	...
 }: let
-	slop = pkgs.callPackage ../../systemModules/hyprland-eis-xtest/package.nix {};
+	slop = unstable.callPackage ../../systemModules/hyprland-eis-xtest/package.nix {};
 in {
 	imports = [inputs.caelestia-shell.homeManagerModules.default];
 	programs.caelestia = {

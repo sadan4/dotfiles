@@ -46,6 +46,7 @@
 		];
 		sessionVariables = {
 			BAT_THEME = "Dracula";
+			# FIXME: remove?
 			SSH_ASKPASS_REQUIRE = "prefer";
 		};
 		sessionPath = [

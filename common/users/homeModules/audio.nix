@@ -1,4 +1,5 @@
 {
+	lib,
 	pkgs,
 	inputs,
 	...
@@ -6,11 +7,13 @@
 	imports = [
 	];
 	home = {
-		packages = with pkgs; [
-			spotify
-			pulseaudioFull
-			pavucontrol
-		];
+		packages = with pkgs;
+			[
+				pulseaudioFull
+				pavucontrol
+			]
+			# no arm build :(
+			++ lib.optionals stdenv.hostPlatform.isx86_64 [spotify];
 	};
 	stylix = {
 		targets = {

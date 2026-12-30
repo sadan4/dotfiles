@@ -426,6 +426,26 @@
         "type": "github"
       }
     },
+    "glymur": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2",
+        "zenbook-a16-linux": "zenbook-a16-linux"
+      },
+      "locked": {
+        "lastModified": 1798325809,
+        "narHash": "sha256-eg2rbN/6fCkgd9d8hdy82+WWugGUlZteAA6Y2s/q7yI=",
+        "owner": "burk3",
+        "repo": "glymur-flake",
+        "rev": "7d111a17c369d54206348209ea04251dc5f41874",
+        "type": "github"
+      },
+      "original": {
+        "owner": "burk3",
+        "repo": "glymur-flake",
+        "rev": "7d111a17c369d54206348209ea04251dc5f41874",
+        "type": "github"
+      }
+    },
     "gnome-shell": {
       "flake": false,
       "locked": {
@@ -637,6 +657,22 @@
     },
     "nixpkgs_2": {
       "locked": {
+        "lastModified": 1792094642,
+        "narHash": "sha256-zp8ToDMnqZcu4o4IH9pdwXFXGp7yLm/M0dEnNWnyd7I=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "fe13242281a67641c0102cdb1087f0ebe586c7df",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
         "lastModified": 1797783218,
         "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
         "owner": "nixos",
@@ -651,7 +687,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_3": {
+    "nixpkgs_4": {
       "locked": {
         "lastModified": 1792116957,
         "narHash": "sha256-EjZqHKObBfIOeHZnMRVV87HB3pPq/WBkmRJWyFxmZu8=",
@@ -667,7 +703,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_4": {
+    "nixpkgs_5": {
       "locked": {
         "lastModified": 1744536153,
         "narHash": "sha256-awS2zRgF4uTwrOKwwiJcByDzDOdo3Q1rPZbiHQg/N38=",
@@ -783,12 +819,13 @@
         "ceserver": "ceserver",
         "chrome-pak": "chrome-pak",
         "flake-parts": "flake-parts",
+        "glymur": "glymur",
         "home-manager": "home-manager",
         "home-manager-unstable": "home-manager-unstable",
         "nix-cppman": "nix-cppman",
         "nix-index-database": "nix-index-database",
         "nixos-wsl": "nixos-wsl",
-        "nixpkgs": "nixpkgs_2",
+        "nixpkgs": "nixpkgs_3",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "plasma-manager": "plasma-manager",
         "saladware": "saladware",
@@ -801,7 +838,7 @@
     },
     "rust-overlay": {
       "inputs": {
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_5"
       },
       "locked": {
         "lastModified": 1774926780,
@@ -839,7 +876,7 @@
     },
     "sops-nix": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1796704025,
@@ -1166,6 +1203,22 @@
       "original": {
         "owner": "sadan4",
         "repo": "transcode",
+        "type": "github"
+      }
+    },
+    "zenbook-a16-linux": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792340394,
+        "narHash": "sha256-6EJ/COv4QVnAaNLvENAHvqIc2EKJJR2xAB6OZnEOS+g=",
+        "owner": "FixItFoundry",
+        "repo": "zenbook-a16-linux",
+        "rev": "834fc4e48f9e01787442ad5515ab8e5aada15b0c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "FixItFoundry",
+        "repo": "zenbook-a16-linux",
         "type": "github"
       }
     }

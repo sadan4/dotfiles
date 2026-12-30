@@ -59,6 +59,7 @@
 			url = "github:sadan4/shell";
 			inputs.nixpkgs.follows = "nixpkgs-unstable";
 		};
+		glymur.url = "github:burk3/glymur-flake/7d111a17c369d54206348209ea04251dc5f41874";
 		flake-parts.url = "github:hercules-ci/flake-parts";
 		nix-cppman = {
 			url = "github:sadan4/cppman";
@@ -76,7 +77,21 @@
 		nixpkgs-unstable,
 		flake-parts,
 		...
-	} @ inputs:
+	} @ inputs: let
+		a16Args = {
+			inherit inputs;
+			stable =
+				import nixpkgs {
+					system = "aarch64-linux";
+					config.allowUnfree = true;
+				};
+			unstable =
+				import nixpkgs-unstable {
+					system = "aarch64-linux";
+					config.allowUnfree = true;
+				};
+		};
+	in
 		flake-parts.lib.mkFlake {inherit inputs;} {
 			debug = true;
 			systems = ["x86_64-linux"];
@@ -166,6 +181,16 @@
 											];
 									}
 								)
+							];
+						};
+					# ASUS Zenbook A16.
+					a16 =
+						nixpkgs.lib.nixosSystem {
+							specialArgs = a16Args;
+							modules = [
+								./boxes/a16/configuration.nix
+								inputs.home-manager.nixosModules.default
+								inputs.stylix.nixosModules.stylix
 							];
 						};
 					nix-desktop-evo4b5 =

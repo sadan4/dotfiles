@@ -22,6 +22,14 @@ hl.monitor({
   scale = "1",
 })
 
+-- laptop panel (a16)
+hl.monitor({
+  output = "eDP-1",
+  mode = "preferred",
+  position = "auto",
+  scale = "1.5",
+})
+
 -- fallback for anything else
 hl.monitor({
   output = "",
