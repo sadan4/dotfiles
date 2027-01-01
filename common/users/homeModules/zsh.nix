@@ -101,6 +101,10 @@ in {
 			oh-my-zsh.enable = true;
 			inherit initContent;
 			enableCompletion = true;
+			history = {
+				size = 1000000;
+				save = 1000000;
+			};
 			plugins = [
 				{
 					name = "zsh-nix-shell";
